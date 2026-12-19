@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-label="Bandit level completion matrix from level 00 to level 33">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221f1c"/>
+      <stop offset="100%" stop-color="#1b1815"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="244" rx="14" fill="url(#cardBg)" stroke="#3e3731" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="34" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.6" fill="#c9bfa9">LEVEL COMPLETION MATRIX</text>
+
+  <!-- Legend -->
+  <g transform="translate(739, 24)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#a89f92">
+    <rect x="0" y="2" width="12" height="12" rx="3" fill="#9fd356" fill-opacity="0.22" stroke="#9fd356" stroke-width="1.1"/>
+    <text x="18" y="12">password</text>
+
+    <rect x="92" y="2" width="12" height="12" rx="3" fill="#e9c46a" fill-opacity="0.22" stroke="#e9c46a" stroke-width="1.1"/>
+    <text x="110" y="12">password + ssh key</text>
+
+    <rect x="248" y="2" width="12" height="12" rx="3" fill="#e76f51" fill-opacity="0.25" stroke="#e76f51" stroke-width="1.2"/>
+    <text x="266" y="12">final</text>
+
+    <rect x="318" y="2" width="12" height="12" rx="3" fill="none" stroke="#5b5248" stroke-dasharray="3,2" stroke-width="1.1"/>
+    <text x="336" y="12">no level</text>
+  </g>
+
+  <line x1="34" y1="54" x2="1161" y2="54" stroke="#332d27" stroke-width="1"/>
+
+  <!-- Row 1: Levels 00 - 17 (18 tiles, w=56, gap=7, startX=34, y=72) -->
+  <g transform="translate(34, 72)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="middle">
+    <!-- 00 -->
+    <rect x="0" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="28" y="28" font-size="16" font-weight="700" fill="#e7f5cd">00</text>
+    <text x="28" y="45" font-size="9" fill="#a8d864">INIT</text>
+    <!-- 01 -->
+    <rect x="63" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="91" y="28" font-size="16" font-weight="700" fill="#e7f5cd">01</text>
+    <text x="91" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 02 -->
+    <rect x="126" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="154" y="28" font-size="16" font-weight="700" fill="#e7f5cd">02</text>
+    <text x="154" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 03 -->
+    <rect x="189" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="217" y="28" font-size="16" font-weight="700" fill="#e7f5cd">03</text>
+    <text x="217" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 04 -->
+    <rect x="252" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="280" y="28" font-size="16" font-weight="700" fill="#e7f5cd">04</text>
+    <text x="280" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 05 -->
+    <rect x="315" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="343" y="28" font-size="16" font-weight="700" fill="#e7f5cd">05</text>
+    <text x="343" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 06 -->
+    <rect x="378" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="406" y="28" font-size="16" font-weight="700" fill="#e7f5cd">06</text>
+    <text x="406" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 07 -->
+    <rect x="441" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="469" y="28" font-size="16" font-weight="700" fill="#e7f5cd">07</text>
+    <text x="469" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 08 -->
+    <rect x="504" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="532" y="28" font-size="16" font-weight="700" fill="#e7f5cd">08</text>
+    <text x="532" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 09 -->
+    <rect x="567" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="595" y="28" font-size="16" font-weight="700" fill="#e7f5cd">09</text>
+    <text x="595" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 10 -->
+    <rect x="630" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="658" y="28" font-size="16" font-weight="700" fill="#e7f5cd">10</text>
+    <text x="658" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 11 -->
+    <rect x="693" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="721" y="28" font-size="16" font-weight="700" fill="#e7f5cd">11</text>
+    <text x="721" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 12 -->
+    <rect x="756" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="784" y="28" font-size="16" font-weight="700" fill="#e7f5cd">12</text>
+    <text x="784" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 13 -->
+    <rect x="819" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="847" y="28" font-size="16" font-weight="700" fill="#e7f5cd">13</text>
+    <text x="847" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 14 (SSH KEY) -->
+    <rect x="882" y="0" width="56" height="58" rx="8" fill="#e9c46a" fill-opacity="0.2" stroke="#e9c46a" stroke-opacity="0.85" stroke-width="1.4"/>
+    <text x="910" y="28" font-size="16" font-weight="700" fill="#fbf0cc">14</text>
+    <text x="910" y="45" font-size="9" font-weight="700" fill="#f2d68b">SSH</text>
+    <!-- 15 -->
+    <rect x="945" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="973" y="28" font-size="16" font-weight="700" fill="#e7f5cd">15</text>
+    <text x="973" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 16 -->
+    <rect x="1008" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="1036" y="28" font-size="16" font-weight="700" fill="#e7f5cd">16</text>
+    <text x="1036" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 17 (SSH KEY) -->
+    <rect x="1071" y="0" width="56" height="58" rx="8" fill="#e9c46a" fill-opacity="0.2" stroke="#e9c46a" stroke-opacity="0.85" stroke-width="1.4"/>
+    <text x="1099" y="28" font-size="16" font-weight="700" fill="#fbf0cc">17</text>
+    <text x="1099" y="45" font-size="9" font-weight="700" fill="#f2d68b">SSH</text>
+  </g>
+
+  <!-- Row 2: Levels 18 - 34 (17 tiles + endcap) -->
+  <g transform="translate(34, 144)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="middle">
+    <!-- 18 -->
+    <rect x="0" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="28" y="28" font-size="16" font-weight="700" fill="#e7f5cd">18</text>
+    <text x="28" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 19 -->
+    <rect x="63" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="91" y="28" font-size="16" font-weight="700" fill="#e7f5cd">19</text>
+    <text x="91" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 20 -->
+    <rect x="126" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="154" y="28" font-size="16" font-weight="700" fill="#e7f5cd">20</text>
+    <text x="154" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 21 -->
+    <rect x="189" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="217" y="28" font-size="16" font-weight="700" fill="#e7f5cd">21</text>
+    <text x="217" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 22 -->
+    <rect x="252" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="280" y="28" font-size="16" font-weight="700" fill="#e7f5cd">22</text>
+    <text x="280" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 23 -->
+    <rect x="315" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="343" y="28" font-size="16" font-weight="700" fill="#e7f5cd">23</text>
+    <text x="343" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 24 -->
+    <rect x="378" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="406" y="28" font-size="16" font-weight="700" fill="#e7f5cd">24</text>
+    <text x="406" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 25 -->
+    <rect x="441" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="469" y="28" font-size="16" font-weight="700" fill="#e7f5cd">25</text>
+    <text x="469" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 26 (SSH KEY) -->
+    <rect x="504" y="0" width="56" height="58" rx="8" fill="#e9c46a" fill-opacity="0.2" stroke="#e9c46a" stroke-opacity="0.85" stroke-width="1.4"/>
+    <text x="532" y="28" font-size="16" font-weight="700" fill="#fbf0cc">26</text>
+    <text x="532" y="45" font-size="9" font-weight="700" fill="#f2d68b">SSH</text>
+    <!-- 27 -->
+    <rect x="567" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="595" y="28" font-size="16" font-weight="700" fill="#e7f5cd">27</text>
+    <text x="595" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 28 -->
+    <rect x="630" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="658" y="28" font-size="16" font-weight="700" fill="#e7f5cd">28</text>
+    <text x="658" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 29 -->
+    <rect x="693" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="721" y="28" font-size="16" font-weight="700" fill="#e7f5cd">29</text>
+    <text x="721" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 30 -->
+    <rect x="756" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="784" y="28" font-size="16" font-weight="700" fill="#e7f5cd">30</text>
+    <text x="784" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 31 -->
+    <rect x="819" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="847" y="28" font-size="16" font-weight="700" fill="#e7f5cd">31</text>
+    <text x="847" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 32 -->
+    <rect x="882" y="0" width="56" height="58" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="910" y="28" font-size="16" font-weight="700" fill="#e7f5cd">32</text>
+    <text x="910" y="45" font-size="9" fill="#a8d864">OK</text>
+    <!-- 33 (FINAL) -->
+    <rect x="945" y="0" width="56" height="58" rx="8" fill="#e76f51" fill-opacity="0.22" stroke="#e76f51" stroke-opacity="0.9" stroke-width="1.6"/>
+    <text x="973" y="28" font-size="16" font-weight="800" fill="#ffe1d8">33</text>
+    <text x="973" y="45" font-size="9" font-weight="700" fill="#f49d86">FINAL</text>
+    <!-- 34 (NO LEVEL) -->
+    <rect x="1008" y="0" width="119" height="58" rx="8" fill="none" stroke="#5b5248" stroke-dasharray="5,4" stroke-width="1.2"/>
+    <text x="1067" y="27" font-size="14" font-weight="700" fill="#7c7267">34</text>
+    <text x="1067" y="44" font-size="10" fill="#6f665c">no level yet</text>
+  </g>
+
+  <!-- Subtle bottom caption -->
+  <text x="34" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8b8277">total: 34/34 levels captured in pass.txt  ·  private keys saved for levels 14, 17, and 26</text>
+  <text x="1161" y="226" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#b8e36b">100.0%</text>
+</svg>

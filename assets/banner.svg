@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="OverTheWire Bandit — Levels 00 to 33 Completed">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221f1c"/>
+      <stop offset="55%" stop-color="#2b2723"/>
+      <stop offset="100%" stop-color="#1b1815"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9fd356"/>
+      <stop offset="55%" stop-color="#e9c46a"/>
+      <stop offset="100%" stop-color="#e76f51"/>
+    </linearGradient>
+    <radialGradient id="glowGreen" cx="18%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#9fd356" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#9fd356" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="85%" cy="35%" r="38%">
+      <stop offset="0%" stop-color="#e9c46a" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#e9c46a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.028" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frameClip">
+      <rect x="2" y="2" width="1196" height="316" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer rounded terminal frame -->
+  <rect x="2" y="2" width="1196" height="316" rx="16" fill="url(#bg)" stroke="#443d36" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="316" rx="16" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1196" height="316" rx="16" fill="url(#glowGreen)"/>
+  <rect x="2" y="2" width="1196" height="316" rx="16" fill="url(#glowAmber)"/>
+
+  <!-- Top chrome bar -->
+  <path d="M 2 18 Q 2 2 18 2 L 1182 2 Q 1198 2 1198 18 L 1198 44 L 2 44 Z" fill="#181512" fill-opacity="0.9"/>
+  <line x1="2" y1="44" x2="1198" y2="44" stroke="#3c352f" stroke-width="1"/>
+  <circle cx="28" cy="23" r="6.5" fill="#e76f51"/>
+  <circle cx="50" cy="23" r="6.5" fill="#e9c46a"/>
+  <circle cx="72" cy="23" r="6.5" fill="#9fd356"/>
+  <text x="600" y="28" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#9e9589">bandit33@bandit.labs.overthewire.org — ssh -p 2220</text>
+  <rect x="1084" y="13" width="90" height="20" rx="10" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="1098" cy="23" r="3.5" fill="#9fd356"/>
+  <text x="1136" y="27" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#b8e36b">CLEARED</text>
+
+  <!-- Decorative subtle arc like screenshot background -->
+  <g clip-path="url(#frameClip)">
+    <circle cx="1060" cy="340" r="240" fill="#3a332d" fill-opacity="0.28"/>
+  </g>
+
+  <!-- Left terminal prompt + headline -->
+  <g transform="translate(56, 98)">
+    <text x="0" y="0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600">
+      <tspan fill="#b8e36b">bandit33@bandit</tspan><tspan fill="#d8d1c5">:</tspan><tspan fill="#e76f51">~</tspan><tspan fill="#d8d1c5">$ cat README.txt</tspan>
+    </text>
+
+    <text x="0" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="68" font-weight="800" letter-spacing="8" fill="#f3eee4">BANDIT</text>
+    <rect x="312" y="26" width="20" height="54" rx="3" fill="#9fd356" fill-opacity="0.88"/>
+
+    <text x="0" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" letter-spacing="2.2" fill="#c9bfa9">OVERTHEWIRE  ·  WARGAME ARTIFACTS</text>
+
+    <!-- Status pills -->
+    <g transform="translate(0, 140)">
+      <rect x="0" y="0" width="166" height="34" rx="8" fill="#9fd356" fill-opacity="0.14" stroke="#9fd356" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="83" y="22" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#c4ea7a">LEVELS  00 → 33</text>
+
+      <rect x="180" y="0" width="144" height="34" rx="8" fill="#e9c46a" fill-opacity="0.13" stroke="#e9c46a" stroke-opacity="0.5" stroke-width="1.2"/>
+      <text x="252" y="22" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#f2d68b">34 / 34 SOLVED</text>
+
+      <rect x="338" y="0" width="136" height="34" rx="8" fill="#e76f51" fill-opacity="0.13" stroke="#e76f51" stroke-opacity="0.5" stroke-width="1.2"/>
+      <text x="406" y="22" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#f29b82">3 SSH KEYS</text>
+    </g>
+  </g>
+
+  <!-- Right side stats card -->
+  <g transform="translate(808, 86)">
+    <rect x="0" y="0" width="336" height="190" rx="12" fill="#181512" fill-opacity="0.72" stroke="#3f3831" stroke-width="1.2"/>
+    <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.6" fill="#9e9589">SESSION SUMMARY</text>
+    <line x1="24" y1="48" x2="312" y2="48" stroke="#342e28" stroke-width="1"/>
+
+    <text x="24" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#a89f92">host</text>
+    <text x="312" y="78" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#ede7dc">overthewire.org:2220</text>
+
+    <text x="24" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#a89f92">final user</text>
+    <text x="312" y="106" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#b8e36b">bandit33</text>
+
+    <text x="24" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#a89f92">artifacts</text>
+    <text x="312" y="134" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#f2d68b">pass + 3 keys + proof</text>
+
+    <!-- Progress bar -->
+    <rect x="24" y="156" width="288" height="10" rx="5" fill="#2f2a25"/>
+    <rect x="24" y="156" width="288" height="10" rx="5" fill="url(#accentBar)"/>
+  </g>
+
+  <!-- Bottom accent stripe -->
+  <rect x="18" y="313" width="1164" height="5" rx="2.5" fill="url(#accentBar)" fill-opacity="0.85"/>
+</svg>
